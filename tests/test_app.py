@@ -16,7 +16,7 @@ def client():
 def test_health_ok(client):
     """ /health возвращает 200 и корректный JSON. """
     response = client.get("/health")
-    assert response.status_code == 201  # намеренная ошибка для демонстрации красного билда
+    assert response.status_code == 200
     assert response.get_json() == {"status": "ok"}
 
 
