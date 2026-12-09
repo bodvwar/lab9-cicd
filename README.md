@@ -11,10 +11,12 @@ lab9/
 ├── requirements.txt                # runtime-зависимости
 ├── requirements-dev.txt            # зависимости для CI (pytest, flake8)
 ├── .flake8                         # настройки линтера
+├── pytest.ini                      # путь импорта для pytest в CI
 ├── Dockerfile                      # сборка Docker-образа
-├── .github/workflows/ci-cd.yml     # конвейер GitHub Actions
-└── Отчёт.md                        # отчёт по лабораторной работе
+└── .github/workflows/ci-cd.yml     # конвейер GitHub Actions
 ```
+
+Отчёт и скриншоты запусков хранятся локально и в репозиторий не включаются.
 
 ## Локальный запуск
 
